@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Abang 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#fffaf5,#f7f3ff);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:720px;
+background:rgba(255,255,255,.95);
+padding:40px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+backdrop-filter:blur(10px);
+animation:muncul 1.3s;
+position:relative;
+z-index:2;
+}
+
+h1{
+font-family:Great Vibes;
+font-size:60px;
+text-align:center;
+color:#5c5470;
+margin-bottom:20px;
+}
+
+p{
+line-height:1.9;
+font-size:17px;
+color:#555;
+text-align:justify;
+}
+
+button{
+display:block;
+margin:35px auto 0;
+padding:13px 30px;
+border:none;
+border-radius:50px;
+background:#6c63ff;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#pesan{
+display:none;
+margin-top:25px;
+padding:20px;
+background:#f9f6ff;
+border-radius:15px;
+text-align:center;
+animation:muncul 1s;
+}
+
+#pesan h2{
+font-family:Great Vibes;
+font-size:40px;
+color:#6c63ff;
+margin-bottom:15px;
+}
+
+.footer{
+margin-top:30px;
+text-align:center;
+font-size:14px;
+color:#999;
+}
+
+.bunga{
+position:absolute;
+top:-20px;
+font-size:22px;
+animation:jatuh linear infinite;
+opacity:.7;
+}
+
+@keyframes jatuh{
+0%{
+transform:translateY(-50px) rotate(0deg);
+}
+100%{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+@keyframes muncul{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Untuk Abang 🤍</h1>
+
+<p>
+Kalau Abang sedang membaca ini, berarti ada sesuatu yang ingin adik sampaikan dengan hati yang tenang.
+
+Terima kasih karena selama ini sudah hadir dalam perjalanan adik. Mungkin tidak semua hari berjalan mudah, dan mungkin kita sama-sama pernah melakukan kesalahan tanpa sadar.
+
+Adik ingin meminta maaf apabila sikap, kata-kata, atau harapan adik pernah membuat Abang merasa terbebani. Itu bukan niat adik.
+
+Sebenarnya, adik hanya ingin merasa didengar dan dimengerti. Sama seperti adik juga ingin belajar memahami keadaan Abang.
+
+Adik tidak sedang mencari seseorang yang sempurna. Adik hanya berharap ketika ada masalah, kita bisa membicarakannya tanpa saling memendam.
+
+Kalau memang hubungan ini masih layak diperjuangkan, semoga kita bisa memperbaikinya bersama-sama.
+
+Dan kalau suatu hari nanti perjalanan kita berbeda, adik tetap bersyukur pernah mengenal seseorang yang telah memberi banyak pelajaran tentang menghargai, mengerti, dan belajar mencintai dengan lebih dewasa.
+
+Terima kasih sudah membaca sampai selesai.
+</p>
+
+<button onclick="buka()">Buka Pesan Terakhir 🤍</button>
+
+<div id="pesan">
+<h2>Terima Kasih</h2>
+
+<p style="text-align:center">
+Semoga setelah ini kita bisa berbicara dengan hati yang lebih tenang.<br><br>
+
+Apa pun yang terjadi nanti, adik tidak ingin kita saling menyimpan luka atau kebencian.
+
+Semoga Allah selalu menjaga langkah Abang, memudahkan setiap urusan, dan memberikan yang terbaik untuk masa depan kita masing-masing.
+
+🤍
+</p>
+
+</div>
+
+<div class="footer">
+Dibuat dengan tulus • Untuk seseorang yang berarti
+</div>
+
+</div>
+
+<script>
+function buka(){
+document.getElementById("pesan").style.display="block";
+}
+
+const emoji=["🤍","🌸","✨"];
+
+for(let i=0;i<25;i++){
+let bunga=document.createElement("div");
+bunga.className="bunga";
+bunga.innerHTML=emoji[Math.floor(Math.random()*emoji.length)];
+bunga.style.left=Math.random()*100+"vw";
+bunga.style.animationDuration=(5+Math.random()*7)+"s";
+bunga.style.animationDelay=Math.random()*5+"s";
+document.body.appendChild(bunga);
+}
+</script>
+
+</body>
+</html>
